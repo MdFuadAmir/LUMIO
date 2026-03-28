@@ -2,12 +2,14 @@ import { useEffect, useState } from "react";
 // eslint-disable-next-line no-unused-vars
 import { motion, AnimatePresence } from "framer-motion";
 import { FaBars, FaTimes } from "react-icons/fa";
-import { Link, NavLink, useLocation } from "react-router";
+import { useLocation } from "react-router";
 import Logo from "../Utils/Logo";
 
 const Navbar = () => {
   const location = useLocation();
   const [open, setOpen] = useState(false);
+  const currentHash = location.hash;
+  const isActive = (item) => currentHash === `#${item.toLowerCase()}`;
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -24,36 +26,21 @@ const Navbar = () => {
       transition-colors duration-500"
     >
       <div className="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
-
         {/* Logo */}
-        <Logo/>
+        <Logo />
 
         {/* Desktop Menu */}
         <div className="hidden md:flex gap-8 text-slate-600 dark:text-gray-300">
-
-          <NavLink
-            to={"/"}
-            className={({ isActive }) =>
-              `hover:text-cyan-500 transition ${
-                isActive ? "text-cyan-500 font-semibold" : ""
-              }`
-            }
-          >
-            Home
-          </NavLink>
-
           {menuItems.map((item) => (
-            <NavLink
+            <a
               key={item}
-              to={`/${item.toLowerCase()}`}
-              className={({ isActive }) =>
-                `hover:text-cyan-500 transition ${
-                  isActive ? "text-cyan-500 font-semibold" : ""
-                }`
-              }
+              href={`#${item.toLowerCase()}`}
+              className={`hover:text-cyan-500 transition ${
+                isActive(item) ? "text-cyan-500 font-semibold" : ""
+              }`}
             >
               {item}
-            </NavLink>
+            </a>
           ))}
         </div>
 
@@ -64,7 +51,6 @@ const Navbar = () => {
         >
           {open ? <FaTimes /> : <FaBars />}
         </div>
-
       </div>
 
       {/* Mobile Menu */}
@@ -80,31 +66,20 @@ const Navbar = () => {
             px-6 pb-6 border-t border-slate-200 dark:border-white/10"
           >
             <div className="flex flex-col gap-4 mt-3">
-
-              <NavLink
-                to={"/"}
-                onClick={() => setOpen(false)}
-                className="border-b border-slate-200 dark:border-white/10 pb-2 hover:text-cyan-500 transition"
-              >
-                Home
-              </NavLink>
-
               {menuItems.map((item) => (
-                <Link
+                <a
                   key={item}
-                  to={`/${item.toLowerCase()}`}
+                  href={`#${item.toLowerCase()}`}
                   onClick={() => setOpen(false)}
                   className="border-b border-slate-200 dark:border-white/10 pb-2 hover:text-cyan-500 transition"
                 >
                   {item}
-                </Link>
+                </a>
               ))}
-
             </div>
           </motion.div>
         )}
       </AnimatePresence>
-
     </nav>
   );
 };

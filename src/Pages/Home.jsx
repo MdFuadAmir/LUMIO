@@ -14,13 +14,13 @@ const Home = () => {
     <div className="overflow-hidden">
       <Hero />
       <Teck />
-      <About/>
-      <Skills/>
-      <Projects/>
+      <About />
+      <Skills />
+      <Projects />
       <Experience />
       <Services />
       <Testimonials />
-      <Contact/>
+      <Contact />
       <CTA />
     </div>
   );

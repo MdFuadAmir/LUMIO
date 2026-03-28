@@ -10,17 +10,48 @@ import {
 } from "react-icons/si";
 
 const skills = [
-  { name: "React", level: 90, icon: SiReact, color: "text-cyan-500 dark:text-cyan-400" },
-  { name: "JavaScript", level: 85, icon: SiJavascript, color: "text-yellow-500 dark:text-yellow-400" },
-  { name: "Node.js", level: 80, icon: SiNodedotjs, color: "text-green-600 dark:text-green-500" },
-  { name: "Express.js", level: 75, icon: SiExpress, color: "text-gray-600 dark:text-gray-300" },
-  { name: "MongoDB", level: 78, icon: SiMongodb, color: "text-green-700 dark:text-green-600" },
-  { name: "Tailwind CSS", level: 88, icon: SiTailwindcss, color: "text-sky-500 dark:text-sky-400" },
+  {
+    name: "React",
+    level: 90,
+    icon: SiReact,
+    color: "text-cyan-500 dark:text-cyan-400",
+  },
+  {
+    name: "JavaScript",
+    level: 85,
+    icon: SiJavascript,
+    color: "text-yellow-500 dark:text-yellow-400",
+  },
+  {
+    name: "Node.js",
+    level: 80,
+    icon: SiNodedotjs,
+    color: "text-green-600 dark:text-green-500",
+  },
+  {
+    name: "Express.js",
+    level: 75,
+    icon: SiExpress,
+    color: "text-gray-600 dark:text-gray-300",
+  },
+  {
+    name: "MongoDB",
+    level: 78,
+    icon: SiMongodb,
+    color: "text-green-700 dark:text-green-600",
+  },
+  {
+    name: "Tailwind CSS",
+    level: 88,
+    icon: SiTailwindcss,
+    color: "text-sky-500 dark:text-sky-400",
+  },
 ];
 
 const Skills = () => {
   return (
     <section
+      id="skills"
       className="
       relative py-24 md:py-40 px-4 md:px-10 lg:px-20 overflow-hidden
       text-gray-900 dark:text-white transition-colors duration-500
@@ -37,7 +68,6 @@ const Skills = () => {
       <div className="absolute bottom-0 right-0 w-80 h-80 bg-purple-300/30 dark:bg-purple-500/20 blur-3xl rounded-full"></div>
 
       <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-center relative z-10">
-
         {/* LEFT CONTENT */}
         <motion.div
           initial={{ opacity: 0, x: -40 }}
@@ -52,28 +82,34 @@ const Skills = () => {
           </h2>
 
           <p className="mt-6 text-gray-600 dark:text-gray-400 leading-relaxed">
-            I specialize in building scalable full-stack applications using the MERN stack.
-            My focus is on clean architecture, performance optimization, and delivering
-            smooth user experiences.
+            I specialize in building scalable full-stack applications using the
+            MERN stack. My focus is on clean architecture, performance
+            optimization, and delivering smooth user experiences.
           </p>
 
           <p className="mt-4 text-gray-500 dark:text-gray-500">
-            I continuously explore modern tools and best practices to stay updated
-            with industry standards and improve development quality.
+            I continuously explore modern tools and best practices to stay
+            updated with industry standards and improve development quality.
           </p>
 
           {/* STATS */}
           <div className="mt-8 flex gap-6">
             <div>
-              <h3 className="text-2xl font-bold text-cyan-600 dark:text-cyan-400">2+</h3>
+              <h3 className="text-2xl font-bold text-cyan-600 dark:text-cyan-400">
+                2+
+              </h3>
               <p className="text-sm text-gray-500">Years Experience</p>
             </div>
             <div>
-              <h3 className="text-2xl font-bold text-cyan-600 dark:text-cyan-400">20+</h3>
+              <h3 className="text-2xl font-bold text-cyan-600 dark:text-cyan-400">
+                20+
+              </h3>
               <p className="text-sm text-gray-500">Projects</p>
             </div>
             <div>
-              <h3 className="text-2xl font-bold text-cyan-600 dark:text-cyan-400">10+</h3>
+              <h3 className="text-2xl font-bold text-cyan-600 dark:text-cyan-400">
+                10+
+              </h3>
               <p className="text-sm text-gray-500">Technologies</p>
             </div>
           </div>
@@ -104,7 +140,6 @@ const Skills = () => {
 
               return (
                 <div key={index}>
-
                   {/* TOP */}
                   <div className="flex justify-between items-center mb-2 text-sm">
                     <span className="flex items-center gap-2">
@@ -131,13 +166,11 @@ const Skills = () => {
                       "
                     />
                   </div>
-
                 </div>
               );
             })}
           </div>
         </motion.div>
-
       </div>
     </section>
   );

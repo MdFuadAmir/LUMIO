@@ -1,10 +1,10 @@
-
 // eslint-disable-next-line no-unused-vars
 import { motion } from "framer-motion";
 
 const About = () => {
   return (
     <section
+    id="about"
       className="
       py-24 md:py-44 px-4 md:px-6 
       bg-linear-to-b from-[#f8fafc] via-[#eef2ff] to-[#f1f5f9] 
@@ -14,7 +14,6 @@ const About = () => {
       "
     >
       <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-12 items-center">
-
         {/* LEFT TEXT */}
         <div>
           <motion.h2
@@ -41,7 +40,6 @@ const About = () => {
 
           {/* Highlights */}
           <div className="mt-6 md:mt-8 space-y-3 md:space-y-4">
-
             {[
               "🚀 Building scalable full-stack apps",
               "🎨 Designing modern UI/UX experiences",
@@ -60,13 +58,11 @@ const About = () => {
                 {item}
               </div>
             ))}
-
           </div>
         </div>
 
         {/* RIGHT STATS */}
         <div className="grid grid-cols-2 gap-4 sm:gap-5 md:gap-6">
-
           {/* CARD 1 */}
           <div className="p-4 sm:p-6 md:p-8 bg-linear-to-r from-cyan-500/10 to-blue-500/10 rounded-xl hover:scale-105 transition">
             <h3 className="text-xl sm:text-2xl md:text-3xl font-bold text-cyan-600 dark:text-cyan-400">
@@ -106,7 +102,6 @@ const About = () => {
               Clients
             </p>
           </div>
-
         </div>
       </div>
     </section>

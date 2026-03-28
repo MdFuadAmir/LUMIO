@@ -42,10 +42,8 @@ const Hero = () => {
   text-gray-900 dark:text-white 
   transition-colors duration-500 items-center md:flex
 
-  /* LIGHT MODE */
   bg-linear-to-br from-[#f8fafc] via-[#eef2ff] to-[#f1f5f9]
 
-  /* DARK MODE */
   dark:bg-linear-to-br dark:from-[#020617] dark:via-[#0f172a] dark:to-[#020617]
 "
     >
