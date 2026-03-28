@@ -12,40 +12,41 @@ const services = [
     title: "Full Stack Web Development",
     desc: "End-to-end web application development using MERN stack with scalable architecture and modern UI.",
     icon: FaCode,
-    color: "text-cyan-400",
+    color: "text-cyan-500",
   },
   {
     title: "Frontend UI Development",
     desc: "Pixel-perfect, responsive and animated UI using React, Tailwind CSS and modern design principles.",
     icon: FaLaptopCode,
-    color: "text-purple-400",
+    color: "text-purple-500",
   },
   {
     title: "Backend API Development",
     desc: "Robust REST APIs with Node.js, Express and MongoDB including authentication and security.",
     icon: FaServer,
-    color: "text-green-400",
+    color: "text-green-500",
   },
   {
     title: "Bug Fixing & Optimization",
     desc: "Improve performance, fix issues and optimize code for faster and smoother user experience.",
     icon: FaBug,
-    color: "text-yellow-400",
+    color: "text-yellow-500",
   },
 ];
 
 const Services = () => {
   return (
-    <section className="py-24 px-4 md:px-10 lg:px-20 bg-linear-to-br from-[#020617] via-[#0f172a] to-[#020617] text-white">
+    <section className="py-24 px-4 md:px-10 lg:px-20 bg-white dark:bg-slate-950 text-slate-900 dark:text-white transition-colors duration-500">
       <div className="max-w-6xl mx-auto">
 
         {/* TITLE */}
         <motion.h2
           initial={{ opacity: 0, y: 40 }}
           whileInView={{ opacity: 1, y: 0 }}
-          className="text-3xl md:text-5xl font-bold text-center text-cyan-400 mb-16"
+          className="text-3xl md:text-5xl font-bold text-center mb-16"
         >
-          My Services
+          My{" "}
+          <span className="text-cyan-500">Services</span>
         </motion.h2>
 
         {/* SERVICES GRID */}
@@ -62,7 +63,10 @@ const Services = () => {
                 transition={{ delay: i * 0.15 }}
                 viewport={{ once: true }}
                 whileHover={{ scale: 1.05 }}
-                className="group p-6 rounded-2xl bg-white/5 backdrop-blur border border-white/10 hover:border-cyan-400 transition duration-300"
+                className="group p-6 rounded-2xl 
+                bg-slate-100 dark:bg-white/5 
+                backdrop-blur border border-slate-200 dark:border-white/10 
+                hover:border-cyan-500 transition duration-300"
               >
 
                 {/* ICON */}
@@ -75,17 +79,17 @@ const Services = () => {
                 </motion.div>
 
                 {/* TITLE */}
-                <h3 className="text-xl font-semibold text-white group-hover:text-cyan-300 transition">
+                <h3 className="text-xl font-semibold group-hover:text-cyan-500 transition">
                   {service.title}
                 </h3>
 
                 {/* DESC */}
-                <p className="text-gray-400 mt-3 text-sm leading-relaxed">
+                <p className="text-slate-600 dark:text-gray-400 mt-3 text-sm leading-relaxed">
                   {service.desc}
                 </p>
 
-                {/* HOVER LINE EFFECT */}
-                <div className="mt-5 h-0.5 w-0 bg-cyan-400 group-hover:w-full transition-all duration-500"></div>
+                {/* HOVER LINE */}
+                <div className="mt-5 h-0.5 w-0 bg-cyan-500 group-hover:w-full transition-all duration-500"></div>
 
               </motion.div>
             );
