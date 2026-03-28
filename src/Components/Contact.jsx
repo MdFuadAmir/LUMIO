@@ -18,7 +18,7 @@ const Contact = () => {
   };
 
   return (
-    <section id="contact" className="py-24 px-4 md:px-10 lg:px-20 text-white relative overflow-hidden bg-linear-to-br from-[#020617] via-[#0a0f2c] to-[#020617]">
+    <section id="contact" className="py-24 md:py-44 px-4 md:px-10 lg:px-20 text-white relative overflow-hidden bg-linear-to-br from-[#020617] via-[#0a0f2c] to-[#020617]">
       {/* Animated Glow */}
       <div className="absolute top-0 left-0 w-96 h-96 bg-cyan-500/20 blur-3xl rounded-full animate-pulse"></div>
       <div className="absolute bottom-0 right-0 w-96 h-96 bg-blue-500/20 blur-3xl rounded-full animate-pulse"></div>

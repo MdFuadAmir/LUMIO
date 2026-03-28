@@ -7,7 +7,7 @@ Designed to showcase projects, skills, and personal branding with a clean UI and
 
 ## 🚀 Live Demo
 
-👉 [View Live Site](#) *(Add your deployed link here)*
+👉 [https://lumio-vwjb.vercel.app](#) *(Add your deployed link here)*
 
 ---
 
@@ -82,7 +82,7 @@ src/
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/your-username/lumio-portfolio.git
+git clone https://github.com/MdFuadAmir/LUMIO.git
 cd lumio-portfolio
 ```
 
@@ -109,22 +109,6 @@ npm run preview
 
 ---
 
-## 🔧 Environment Setup (Optional)
-
-Create a `.env` file if needed:
-
-```env
-VITE_APP_TITLE=Lumio Portfolio
-```
-
----
-
-## 📸 Screenshots
-
-*(Add your project screenshots here)*
-
----
-
 ## 🤝 Contributing
 
 Contributions, issues, and feature requests are welcome!
@@ -135,8 +119,8 @@ Feel free to fork this repo and submit a pull request.
 ## 📧 Contact
 
 👤 Your Name
-📩 [your@email.com](mailto:your@email.com)
-🌐 Portfolio: https://your-portfolio-link.com
+📩 [mdfuadamir@email.com](mailto:mdfuadamir@email.com)
+🌐 Portfolio: https://md-fuad-amir.web.app
 
 ---
 

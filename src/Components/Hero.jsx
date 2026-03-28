@@ -36,8 +36,8 @@ const CustonLink = ({ Icon, to }) => {
 
 const Hero = () => {
   return (
-    <section className="min-h-screen px-4 items-center md:flex md:px-10 lg:px-20 py-32 bg-[#0f172a] text-white">
-      <div className="w-full flex flex-col-reverse md:flex-row items-center gap-10 justify-around">
+    <section className=" md:min-h-screen px-4 items-center md:flex md:px-10 lg:px-20 pt-32 pb-12 bg-[#0f172a] text-white">
+      <div className="w-full flex flex-col-reverse md:flex-row items-center gap-24 justify-around">
         {/* LEFT CONTENT */}
 
         <div className="flex items-center gap-6">

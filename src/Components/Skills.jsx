@@ -20,7 +20,7 @@ const skills = [
 
 const Skills = () => {
   return (
-    <section id="skills" className="relative py-24 px-4 md:px-10 lg:px-20 bg-linear-to-b from-[#020617] via-[#0b1220] to-[#020617] text-white overflow-hidden">
+    <section className="relative py-24 md:py-44 px-4 md:px-10 lg:px-20 bg-linear-to-b from-[#020617] via-[#0b1220] to-[#020617] text-white overflow-hidden">
 
       {/* Glow BG */}
       <div className="absolute top-0 left-0 w-80 h-80 bg-cyan-500/20 blur-3xl rounded-full"></div>

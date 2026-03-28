@@ -28,7 +28,7 @@ const projects = [
 
 const Projects = () => {
   return (
-    <section id="projects" className="relative py-24 px-4 md:px-10 lg:px-20 bg-linear-to-b from-[#020617] via-[#0f172a] to-[#020617] text-white overflow-hidden">
+    <section id="projects" className="relative py-24 md:py-44 px-4 md:px-10 lg:px-20 bg-linear-to-b from-[#020617] via-[#0f172a] to-[#020617] text-white overflow-hidden">
       {/* BG Glow */}
       <div className="absolute top-20 left-10 w-72 h-72 bg-purple-500/20 blur-3xl rounded-full"></div>
       <div className="absolute bottom-10 right-10 w-72 h-72 bg-cyan-500/20 blur-3xl rounded-full"></div>

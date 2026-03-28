@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 
 const About = () => {
   return (
-    <section className="py-24 px-4 md:px-6 bg-[#020617] text-white overflow-hidden min-h-screen items-center flex">
+    <section className="py-24 md:py-44 px-4 md:px-6 bg-[#020617] text-white overflow-hidden items-center flex">
       <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-12 items-center">
         {/* LEFT TEXT */}
         <div>
